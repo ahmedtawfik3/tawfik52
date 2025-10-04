@@ -1,0 +1,235 @@
+html {scroll-behavior: smooth;}
+.navbar {font-family: "Poppins", sans-serif;
+font-weight: 400;
+font-size: 14px;}
+
+.header {background-image: linear-gradient(rgba(0,0,0,0.7) , rgba(0,0,0,0.7)) , url(../imgs/bg.jpg);
+background-position: center;
+background-size: cover;
+}
+a {text-decoration: none;
+color: inherit;}
+.h-text {
+font-size: 60px;
+font-family: "Montserrat", sans-serif;
+}
+.h-text h1 {font-size: 50px;}
+.h-icons i {
+font-size: 14px;
+width: 40px;
+height: 40px;
+}
+.sec1-img {max-width:400px;
+position: relative;
+}
+.sec1-img::before {
+content: '';
+position: absolute;
+background-image: url(../imgs/dots.png);
+background-repeat: repeat;
+
+bottom: -30;
+left: -20;
+width: 80%;
+height: 80%;
+z-index: -1;
+}
+.progress {height: 25px;
+font-size: 15px;}
+
+.sec1-txt {font-size: 15px;
+color: #748182;}
+.sec1-txt h1 {font-family: "Montserrat", sans-serif;
+font-weight: 800;
+font-size: 30px;}
+.sec1-txt p {
+font-family: "Poppins", sans-serif; 
+font-weight: 400;
+}
+
+.buttons-sec1 button {font-size: 13px;
+    width: 150px;
+padding: 10px;
+transition: all 0.4s;}
+.btn1:hover {background-color: white !important; color: black !important;}
+.btn2:hover  {background-color: black !important; color: white !important;}
+.sec2 {background-color: #f7f7f7;}
+
+.sec-title {
+background-image: url(../imgs/dots.png);
+background-repeat: repeat;
+width: fit-content;
+}
+.sec-title h3 {
+font-family: "Montserrat", sans-serif;
+font-size: 40px ;
+font-weight: 900;
+font-style: normal;
+line-height: 44px;
+color: rgb(52, 52, 52);
+}
+.icn1 {background-color: #e9e7e7;
+text-align: center;
+background-repeat: repeat;
+
+ }
+ .icn1 i {width: 40px; height: 40px;
+font-size: 23px;}
+.card-text {color: #748182;
+text-align: center;
+font-family: "Poppins", sans-serif;
+font-weight: 400;
+font-size: 15px;
+max-width: 330px;}
+.card .icn1 {transition: all 0.5s;}
+.card:hover .icn1 {
+background-color: black;
+color: white;
+}
+.card-group {box-sizing: border-box;
+padding: 20px;}
+
+.sec3-img {width: 380px;}
+.sec3-img img{width: 100%;}
+
+.sec3-img:hover .layer {opacity: 0.9 !important;}
+ .layer {transition: all 0.4s;
+top: 5px;
+right: 5px;
+bottom: 5px;
+left: 5px;}
+.lay-icn {width: 30px;
+height: 30px;
+font-size: 14px;
+transition: all 0.2s;
+}
+
+.lay-icn:hover {
+background-color: white !important;
+color: black !important;
+border: black solid 1px;
+}
+
+
+ .sec4 {background-color: #f7f7f7;}
+.sec4-cont p {font-size: 17px; color: #748182 ; 
+ max-width: 1000px;}
+ .sec4-cont img {width: 130px;}
+.sec4 .carousel-indicators button {border-radius: 50%;
+width: 12px;
+height: 12px;
+
+background-color: #869791;}
+.smith { font-family: "Montserrat", sans-serif;
+    font-weight: 600;}
+.sec4-txt { font-family: "Poppins", sans-serif;
+font-weight: 600;
+}
+.sec5-txt i {font-size: 30px;
+
+}
+.sec5-txt h3 {font-family: "Montserrat", sans-serif;
+font-weight: 900;}
+
+.sec5-p {font-family: "Poppins", sans-serif;
+font-weight: 600;
+color: #748182;
+}
+
+.sec6-txt {background-color: #5b5b5b;
+
+}
+.sec6-title {font-size: 25px;
+font-family:"Montserrat", sans-serif; 
+font-weight: 500;}
+.sec6-p {font-family:"Montserrat", sans-serif; 
+font-size: 25px;
+font-weight: 700;}
+.sec6 {background-color:#f7f7f7;}
+
+.layer2 {    top: 5px;
+    bottom: 5px;
+    right: 5px;
+    left: 5px;
+
+      transition:all 0.6s ease  ;
+      transform: rotateY(180deg) scale(0.5) ;
+ 
+;}
+.sec6-img {overflow: hidden;}
+.sec6-img img {
+transition: all 0.4s ease;}
+.card:hover .layer2 { opacity: 0.9 !important;
+    transform: rotateY(0) scale(1);
+ 
+
+}
+.sec6-img:hover img { transform: scale(1.2);}
+
+.icn7 {
+background-color: #f7f7f7;
+width: fit-content;
+
+}
+.icn7  {width: 40px;
+height: 40px;
+padding: 35px;
+font-size: 22px;
+transition: all 0.4s;}
+.sec7-txt h6 {
+    font-size: 16px;
+    font-family:"Montserrat", sans-serif; 
+    font-weight: 700px;
+
+}
+.hhh {width: 300px;
+box-sizing: border-box;
+text-align: center;
+}
+.inp1 {
+width: 450px;
+background-color:#f7f7f7 ;
+border: transparent 1px solid;
+padding: 5px;
+}
+.txt-area {
+background-color: #f7f7f7;
+width: 900px;
+border: solid transparent 1px;
+}
+.btn {width: 130px;
+transition: all 0.5s;}
+.btn:hover {background-color: white;
+color: black;}
+.SEC7-FORM input {background-color: #f7f7f7;}
+.SEC7-FORM textarea {background-color: #f7f7f7;
+height: 150px !important;}
+
+.icn6 {width: 40px;
+height:40px;
+font-size: 18px;}
+.icn6:hover {background-color: white !important;
+color: black !important;
+border: 1px solid black;}
+.hhh:hover .icn7 {
+background-color: black;
+color: white;
+}
+.contact-p {font-family: "Poppins", sans-serif;
+font-weight: 400;
+font-size: 14px;
+color: rgb(116, 129, 130);}
+
+.form-control {
+box-shadow: none !important;
+outline: none !important;
+border-color: #f4f4f4 !important;
+background-color: #f4f4f4 !important;
+}
+
+.fin-sec {background-color: #1c1c1c;
+color: #748182;
+height: 75px;
+font-family: "Poppins", sans-serif;
+font-weight: 400;
+font-size: 13px;}
